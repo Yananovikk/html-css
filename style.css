@@ -1,70 +1,90 @@
-body
-{
+body {
     width: 1200px;
     margin: auto;
 }
 
-.header
-{
+.header {
+    /* расположение горизонтально элементов*/
     display: flex;
+    /* центрирование по вертикали */
     align-items: center;
+    /* расположить ширине */
     justify-content: space-between;
-
+    /* внешний отспуп сверху */
+    margin-top: 40px;
+    /* растояние между элементами */
+    gap: 30px;
 }
-.ask-btn
-{
+
+.content-info {
+    color: rgba(47, 43, 67, 0.5);
+}
+
+.ask-btn {
     background-color: #33836e;
+    /* обводки, нет */
     border: none;
+    /* скругление углов */
     border-radius: 10px;
+    /* ынутренние отступы */
     padding: 10px 20px;
     color: white;
     font-size: 16px;
-
 }
-.contacts
-{
-    display: block;
 
-}
-.phone-number
-{
+.phone-number {
     font-weight: bold;
     font-size: 18px;
     display: block;
 }
-.search
-{
+
+.seacrh {
     width: 427px;
     border: none;
-    border-radius: 10px;
-    background-color: rgba(180, 184, 180, 0.644);
+    font-size: 16px;
+    background-color: #bebbcda2;
+    padding: 10px;
 }
-.menu
-{
+
+.menu {
     display: flex;
     margin-top: 40px;
     gap: 30px;
     justify-content: space-between;
-
-}
-.menu-border
-{
-
-box-sizing: border-box;
-display: flex;
-flex-direction: row;
-align-items: center;
-padding: 10px 20px;
-gap: 10px;
-
-width: 202px;
-height: 44px;
-border: 1px solid rgba(47, 43, 67, 0.15);
-border-radius: 10px;
-
-flex: none;
-order: 0;
-flex-grow: 0;
-
+    text-decoration: none;
+    font-size: 16px;
+    align-items: center;
 }
 
+.menu a {
+    text-decoration: none;
+    color: black;
+}
+
+.menu-border {
+    border: 1px solid rgb(173, 164, 164);
+    border-radius: 10px;
+    padding: 10px 20px;
+}
+
+.Line {
+    margin-top: 40px;
+    text-decoration: none;
+    color: rgba(47, 43, 67, 0.5);
+
+}
+
+.Onas {
+    display: flex;
+}
+
+
+.hotline {
+    display: block;
+
+}
+
+.h{
+    display: flex;
+    gap: 30px;
+}
