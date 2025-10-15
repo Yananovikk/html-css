@@ -103,3 +103,23 @@ body {
     text-decoration: none;
     color: black;
 }
+
+.help {
+    display: block;
+}
+
+.menu-pip {
+    display: flex;
+    margin-top: 40px;
+    gap: 30px;
+    justify-content: space-between;
+    text-decoration: none;
+    font-size: 16px;
+    align-items: center;
+}
+
+.w {
+    border: 1px solid rgb(173, 173, 173);
+    border-radius: 10px;
+    padding: 10px 20px;
+}
